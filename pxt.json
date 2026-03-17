@@ -1,0 +1,27 @@
+{
+    "name": "xgol",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "microphone": "*",
+        "gamepad": "github:ETmbit/gamepad#563e218b7ca4b5bb19a5c7e98bfcc49b34d365ae",
+        "xgo-lite": "github:ETmbit/xgo-lite#2d57076f1eb15120c7e1ad7e51a5ed5c7e238143"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "8.0.18",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}
